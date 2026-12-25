@@ -7,7 +7,8 @@ ENV LANG=C.UTF-8
 
 # Setup base
 RUN \
-    apk add --no-cache samba wsdd \
+    apk upgrade --no-cache \
+    && apk add --no-cache samba wsdd \
     && mkdir -p /var/lib/samba \
     && touch \
         /etc/samba/lmhosts \
