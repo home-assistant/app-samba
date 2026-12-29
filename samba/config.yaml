@@ -68,3 +68,4 @@ schema:
   allow_hosts:
     - str
 startup: services
+supervisor_api_tcp: false
