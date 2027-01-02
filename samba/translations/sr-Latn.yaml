@@ -1,0 +1,65 @@
+---
+configuration:
+  username:
+    name: Korisničko ime
+    description: >-
+      Korisničko ime koje želite da koristite za prijavu na Samba server.
+  password:
+    name: Lozinka
+    description: >-
+      Lozinka za korisničko ime podešeno za prijavu.
+  workgroup:
+    name: Radna grupa
+    description: Promenite WORKGROUP u skladu sa potrebama svoje mreže.
+  enabled_shares:
+    name: Omogućene deljene fascikle
+    description: >-
+      Lista deljenih fascikli koje će biti dostupne.
+      Da biste dodali deljenu fasciklu, potrebno je da upišete njen naziv.
+      Dozvoljene vrednosti su local_apps, app_configs, backup, config, media,
+      share i ssl.
+      Stari nazivi addons i addon_configs i dalje se prihvataju i radi
+      kompatibilnosti odgovaraju nazivima local_apps i app_configs.
+      Dozvoljene su samo ove vrednosti;
+      konfiguracija ne može da se sačuva ako se na listi nalazi bilo koja druga.
+  compatibility_mode:
+    name: Omogući režim kompatibilnosti
+    description: >-
+      Omogućite ovo da bi Samba aplikacija koristila stare Samba protokole.
+  apple_compatibility_mode:
+    name: Omogući podešavanja kompatibilnosti za Apple uređaje
+    description: >-
+      Omogućava Samba podešavanja koja poboljšavaju rad sa Apple uređajima.
+      Može izazvati probleme sa sistemima datoteka koji ne podržavaju xattr,
+      kao što je exFAT.
+  netbios:
+    name: Omogući NetBIOS preko IP-a
+    description: >-
+      Omogućava NetBIOS preko IP-a za stare SMB klijente (Windows 95/98/ME,
+      Windows NT, Windows 2000, Windows XP i LanManager klijente). Onemogućite
+      radi bolje bezbednosti i performansi ako nemate stare SMB klijente.
+  local_master:
+    name: Glavni pregledač lokalne mreže
+    description: >-
+      Kada je NetBIOS omogućen, pokušava da postane glavni pregledač
+      (local master browser) u podmreži.
+  network_discovery:
+    name: Omogući otkrivanje na mreži
+    description: >-
+      Oglašava host pomoću protokola Web Services Dynamic Discovery, tako da se
+      automatski pojavljuje u odeljku „Mreža” u Windows istraživaču datoteka.
+      Onemogućite ako se povezujete pomoću imena hosta ili IP adrese i ne želite
+      da se host oglašava na mreži. Deljene fascikle su dostupne u oba slučaja.
+  server_signing:
+    name: Potpisivanje na serveru
+    description: >-
+      Podešava zahteve za potpisivanje poruka SMB servera.
+      Više informacija potražite na stranici uputstva (man) za smb.conf.
+      Promenite ovo samo ako znate da vaši SMB klijenti to podržavaju.
+  veto_files:
+    name: Zabranjene datoteke
+    description: Lista datoteka koje nisu ni vidljive ni dostupne.
+  allow_hosts:
+    name: Dozvoljeni hostovi
+    description: >-
+      Lista hostova/mreža kojima je dozvoljen pristup deljenim fasciklama.
